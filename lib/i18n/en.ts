@@ -15,6 +15,8 @@ export const en: Dict = {
     lead: "Informatics Engineering graduate who builds web apps from the interface to the database.",
     ctaProjects: "See projects",
     ctaContact: "Get in touch",
+    photoAlt: "Photo of Alga Prananda",
+    layerNames: { ui: "Interface", server: "Server", db: "Database" },
   },
   about: {
     title: "About me",

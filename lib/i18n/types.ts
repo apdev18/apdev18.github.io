@@ -15,6 +15,8 @@ export interface Dict {
     lead: string;
     ctaProjects: string;
     ctaContact: string;
+    photoAlt: string;
+    layerNames: { ui: string; server: string; db: string };
   };
   about: { title: string; body: string };
   project: { title: string; summary: string; cta: string; langNote: string | null };

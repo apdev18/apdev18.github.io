@@ -15,6 +15,8 @@ export const id: Dict = {
     lead: "Lulusan Teknik Informatika yang membangun aplikasi web dari tampilan sampai database.",
     ctaProjects: "Lihat proyek",
     ctaContact: "Hubungi saya",
+    photoAlt: "Foto Alga Prananda",
+    layerNames: { ui: "Tampilan", server: "Server", db: "Database" },
   },
   about: {
     title: "Tentang saya",
