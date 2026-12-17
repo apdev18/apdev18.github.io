@@ -77,7 +77,7 @@ function Column({ layer, label, active, motionOk }: { layer: Layer; label: strin
 
   return (
     <div
-      className={`relative overflow-hidden transition-opacity duration-700 ${active ? "opacity-55" : "opacity-20"} ${layer === "ui" ? "" : "hidden md:block"}`}
+      className={`relative overflow-hidden transition-opacity duration-700 ${active ? "opacity-55" : "opacity-20"} max-md:opacity-15 ${layer === "ui" ? "" : "hidden md:block"}`}
     >
       <span
         className={`absolute top-20 left-0 z-10 font-mono text-[10px] tracking-wider text-accent transition-opacity duration-700 ${active ? "opacity-100" : "opacity-0"}`}

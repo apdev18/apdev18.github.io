@@ -18,7 +18,7 @@ export default function EofficePage() {
     <>
       <SiteNav locale="id" showLangSwitch={false} />
       <main>
-        <section className="mx-auto grid max-w-6xl gap-12 overflow-x-clip px-5 pt-10 pb-16 sm:px-10 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] lg:items-center lg:pt-16">
+        <section className="mx-auto grid max-w-6xl gap-12 overflow-x-clip px-5 pt-10 pb-16 sm:px-10 xl:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] xl:items-center xl:pt-16">
           <div>
             <p className="font-mono text-xs text-accent">Proyek · 2026</p>
             <h1 className="mt-4 text-4xl font-semibold leading-[1.05] tracking-tight text-heading sm:text-5xl">

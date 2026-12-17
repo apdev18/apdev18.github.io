@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { gridColumns, gridTilt, liftFor, nearestTile } from "@/lib/anim/grid";
+import { canAutoPeek, gridColumns, gridTilt, liftFor, nearestTile } from "@/lib/anim/grid";
 import { useMotionOk } from "@/lib/anim/useMotionOk";
 import { MODULES } from "@/lib/eoffice/modules";
 
@@ -85,7 +85,7 @@ export function ModuleGrid3D() {
       });
       if (pinned.current) return;
       const near = nearestTile(centers, x, y);
-      const hot = near.dist < HOT_RADIUS && (fromPointer || tilt) ? near.index : -1;
+      const hot = near.dist < HOT_RADIUS && canAutoPeek(cols, fromPointer) ? near.index : -1;
       if (hot !== lastHot) {
         lastHot = hot;
         setActive(hot === -1 ? null : hot);

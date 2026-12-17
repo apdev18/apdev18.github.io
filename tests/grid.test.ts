@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { MODULES } from "@/lib/eoffice/modules";
-import { gridColumns, gridTilt, liftFor, nearestTile } from "@/lib/anim/grid";
+import { canAutoPeek, gridColumns, gridTilt, liftFor, nearestTile } from "@/lib/anim/grid";
 
 describe("e-Office modules", () => {
   it("lists all 21 modules with a description each", () => {
@@ -37,5 +37,17 @@ describe("grid math", () => {
   it("tilts 14 degrees around Y and 12 around X across the full range", () => {
     expect(gridTilt(0.5, 0.5)).toEqual({ ry: 7, rx: -6 });
     expect(gridTilt(0, 0)).toEqual({ ry: 0, rx: 0 });
+  });
+});
+
+describe("auto description card", () => {
+  it("cycles on its own without a mouse when the grid has 3 or 5 columns (projector)", () => {
+    expect(canAutoPeek(3, false)).toBe(true);
+    expect(canAutoPeek(5, false)).toBe(true);
+  });
+
+  it("stays off on 2-column phones unless the pointer drives it", () => {
+    expect(canAutoPeek(2, false)).toBe(false);
+    expect(canAutoPeek(2, true)).toBe(true);
   });
 });
