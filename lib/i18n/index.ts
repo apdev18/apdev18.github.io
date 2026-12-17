@@ -14,3 +14,7 @@ export const SECTION_IDS: Record<Locale, { about: string; projects: string; skil
   id: { about: "tentang", projects: "proyek", skills: "keahlian", contact: "kontak" },
   en: { about: "about", projects: "projects", skills: "skills", contact: "contact" },
 };
+
+export function alternates(locale: Locale) {
+  return { canonical: HOME_PATH[locale], languages: { id: HOME_PATH.id, en: HOME_PATH.en } };
+}

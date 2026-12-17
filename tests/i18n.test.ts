@@ -42,3 +42,11 @@ describe("dictionaries", () => {
     for (const s of [...allStrings(id), ...allStrings(en)]) expect(s).not.toContain("—");
   });
 });
+
+describe("alternates", () => {
+  it("point each home to itself and to its translation", async () => {
+    const { alternates } = await import("@/lib/i18n");
+    expect(alternates("id")).toEqual({ canonical: "/", languages: { id: "/", en: "/en/" } });
+    expect(alternates("en")).toEqual({ canonical: "/en/", languages: { id: "/", en: "/en/" } });
+  });
+});
